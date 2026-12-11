@@ -1,5 +1,6 @@
 terraform {
   required_providers {
+    required_version = ">= 1.17.0"
     aws = {
       source  = "hashicorp/aws"
       version = "~>6.0"
