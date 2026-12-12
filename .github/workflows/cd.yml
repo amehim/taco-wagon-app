@@ -46,7 +46,6 @@ jobs:
     name: Deploy dev
     needs: [get-run-id]
     runs-on: ubuntu-latest
-    environment: dev
     permissions:
       contents: read
       actions: read
